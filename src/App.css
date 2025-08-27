@@ -1,0 +1,18 @@
+.app { font-family: system-ui, sans-serif; padding: 24px; }
+.tg { display: inline-flex; gap: 8px; flex-wrap: wrap; }
+.tg-btn {
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 120ms ease background 120ms ease, border-color 120ms ease;
+}
+.tg-btn:hover { transform: translateY(-1px); }
+.tg-btn:is(:focus-visible) { outline: 3px solid #93c5fd; outline-offset: 2px; }
+.tg-btn.is-active {
+  background: #eef2ff;
+  border-color: #6366f1;
+  font-weight: 600;
+}
+.hint { margin-top: 12px; color: #475569; }
